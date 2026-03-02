@@ -1,0 +1,10 @@
+<%- include('osapohjat/header') %>
+<h2>Sukupolvi <%= getId %></h2>
+<div class="grid">
+    <% pokemonit.forEach(p => { %>
+        <a href="/pokemon/<%= p.name %>" class="card" style="background: white;">
+            <%= p.name.charAt(0).toUpperCase() + p.name.slice(1) %>
+        </a>
+    <% }) %>
+</div>
+<%- include('osapohjat/footer') %>

@@ -1,0 +1,166 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.pokedex-header {
+    background: linear-gradient(90deg, #ee1515 0%, #ff0000 100%);
+    border-bottom: 5px solid #000;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.pokedex-header h1 a {
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #000;
+}
+
+.search-container {
+    display: flex;
+    background: white;
+    border-radius: 30px;
+    padding: 5px 15px;
+    border: 3px solid #000;
+}
+
+.search-container input {
+    border: none;
+    padding: 8px;
+    outline: none;
+    font-size: 1rem;
+    width: 200px;
+}
+
+.search-btn {
+    background: #3b4cca;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background: #ffde00;
+    color: #3b4cca;
+}
+
+main {
+    padding: 40px 5%;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border: 3px solid #000;
+    border-radius: 15px;
+    padding: 30px 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 1.4rem;
+    box-shadow: 5px 5px 0px #000;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0px #3b4cca;
+    background: #ffde00;
+}
+
+.pokemon-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.main-info {
+    background: white;
+    border: 4px solid #000;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 10px 10px 0px #ee1515;
+    text-align: center;
+    flex: 1;
+    min-width: 300px;
+}
+
+.main-info h2 {
+    font-size: 2.5rem;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.side-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.side-info div {
+    background: white;
+    border: 3px solid #000;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px 0px #3b4cca;
+}
+
+.side-info h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 5px 0;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    font-weight: bold;
+    color: #666;
+}

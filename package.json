@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^4.22.1",
+    "node-fetch": "^3.3.2"
+  },
+  "name": "pokedex-serveri",
+  "version": "1.0.0",
+  "main": "pokedex.js",
+  "scripts": {
+    "start": "node pokedex.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

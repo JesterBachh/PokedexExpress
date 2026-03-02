@@ -1,0 +1,27 @@
+<%- include('osapohjat/header') %>
+<div class="pokemon-detail">
+    <div class="main-info">
+        <h2><%= p.name %></h2>
+        <img src="<%= p.sprites.front_default %>" width="250" alt="<%= p.name %>">
+    </div>
+
+    <div class="side-info">
+        <div>
+            <strong>Types</strong>
+            <ul style="list-style: none; padding: 0;">
+                <% p.types.forEach(type => { %>
+                    <li>• <%= type.type.name %></li>
+                <% }) %>
+            </ul>
+        </div>
+        <div>
+            <strong>Stats</strong>
+            <ul style="list-style: none; padding: 0;">
+                <% p.stats.forEach(s => { %>
+                    <li>• <%= s.stat.name %>: <%= s.base_stat %></li>
+                <% }) %>
+            </ul>
+        </div>
+    </div>
+</div>
+<%- include('osapohjat/footer') %>

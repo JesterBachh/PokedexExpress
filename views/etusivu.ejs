@@ -1,0 +1,10 @@
+<%- include('osapohjat/header') %>
+<main class="grid">
+    <% 
+    const roman = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
+    for(let i = 1; i <= 9; i++) { 
+    %>
+        <a href="/sukupolvi/<%= i %>" class="card"><%= roman[i-1] %></a>
+    <% } %>
+</main>
+<%- include('osapohjat/footer') %>
